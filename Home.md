@@ -1,1 +1,1 @@
-Welcome to the dynamic_MC wiki!
+Welcome to the dynamic_MC wiki! $\tan(x)$
