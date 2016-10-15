@@ -1,3 +1,7 @@
 # Contents
 
-## TO-DO LIST
+## to-do-list
+
+## progress
+
+## preliminary results
