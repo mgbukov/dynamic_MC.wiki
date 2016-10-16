@@ -1,4 +1,4 @@
-# [to-do-list](https://github.com/mgbukov/dynamic_MC/wiki/to-do-list)
+# [to do list (current)](https://github.com/mgbukov/dynamic_MC/wiki/to-do-list-(current))
 
 # [progress](https://github.com/mgbukov/dynamic_MC/wiki/Progress)
 
