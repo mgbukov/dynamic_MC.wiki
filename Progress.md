@@ -5,6 +5,6 @@
 3. problem for SARSA, QL, QL_time to converge for eps=0.1;<br/>
 4. SARSA does not completely reproduce Fig from Sutton&Barto
 </p></details>
-<details><summary>16 Oct 2016: [_short summary here_] </summary><p>
-1. ...
+<details><summary>16 Oct 2016: _short summary here_ </summary><p>
+1. [notebook](../jupyter/example.ipynb)
 </p></details>
