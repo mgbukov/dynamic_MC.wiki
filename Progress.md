@@ -1,4 +1,10 @@
 # Oct 2016
-## 15 Oct 2016: short keyword description + link to jupyter nb embedded in date
-
-
+<details><summary>15 Oct 2016: initiated project</summary><p>
+1. Q-learning converges faster than SARSA;<br/>
+2. Q-learning with t-dep states learn but not efficiently;<br/>
+3. problem for SARSA, QL, QL_time to converge for eps=0.1;<br/>
+4. SARSA does not completely reproduce Fig from Sutton&Barto
+</p></details>
+<details><summary>16 Oct 2016: [_short summary here_] </summary><p>
+1. ...
+</p></details>
