@@ -1,6 +1,6 @@
 # Contents
 
-## [to-do-list](#to-do-list)
+## [to-do-list](https://github.com/mgbukov/dynamic_MC/wiki/to-do-list)
 
 ## progress [https://github.com/mgbukov/dynamic_MC/wiki/Progress]
 
