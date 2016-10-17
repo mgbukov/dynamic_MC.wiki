@@ -1,6 +1,9 @@
 # Oct 2016
-<details><summary>16 Oct 2016: _short summary here_ </summary><p>
-1. [notebook](../jupyter/example.ipynb)
+<details><summary>17 Oct 2016: ... </summary><p>
+1. 
+</p></details>
+<details><summary>16 Oct 2016: found bug with the features vector `Theta` </summary><p>
+1. `Theta` vector must contain all 2D elements of the tilings.
 </p></details>
 <details><summary>15 Oct 2016: started project</summary><p>
 1. Q-learning converges faster than SARSA;<br/>
