@@ -1,5 +1,5 @@
 # Oct 2016
-<details><summary>17 Oct 2016: Bug in the tiling. Need to include theta parameters for each point of the 2D grid </summary><p>
+<details><summary>17 Oct 2016: Bug in the tiling resolved. Reproduced Barto's plots for Car mountain </summary><p>
 1. 
 </p></details>
 <details><summary>16 Oct 2016: found bug with the features vector `Theta` </summary><p>
