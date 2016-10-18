@@ -1,7 +1,9 @@
 # Oct 2016
-<details><summary>17 Oct 2016: Bug in the tiling resolved. Reproduced Barto's plots for Car mountain </summary><p>
-1. 
+<details><summary>18 Oct 2016: ... </summary><p>
+0. [notebook](../jupyter/example.ipynb) <br/>
+1. [notebook](http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/mgbukov/dynamic_MC/jupyter/example.html)
 </p></details>
+&nbsp; &nbsp; 17 Oct 2016: Bug in the tiling resolved. Reproduced Barto's plots for Car mountain
 <details><summary>16 Oct 2016: found bug with the features vector `Theta` </summary><p>
 1. `Theta` vector must contain all 2D elements of the tilings.
 </p></details>
