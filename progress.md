@@ -1,5 +1,5 @@
 # Oct 2016
-<details><summary>19 Oct 2016: ...</summary><p>
+<details><summary>19 Oct 2016: Performance metric, starting to code True Online learning</summary><p>
 0. Added performance metric to compare learning methods <br/>
 </p></details>
 <details><summary>18 Oct 2016: ... </summary><p>
