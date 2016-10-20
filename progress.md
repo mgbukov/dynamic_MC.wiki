@@ -1,9 +1,11 @@
 # Oct 2016
-<details><summary>19 Oct 2016: Performance metric, starting to code True Online learning</summary><p>
-0. Added performance metric to compare learning methods <br/>
+<details><summary>20 Oct 2016: exploring true online (TO) learning with t-dep states</summary><p>
+1. Edited function RL_QL_time in func_approx.py. Works slowly, requires many episodes to converge. <br/>
 </p></details>
-<details><summary>18 Oct 2016: ... </summary><p>
-0. [notebook](../jupyter/example.ipynb) <br/>
+<details><summary>19 Oct 2016: Performance metric, starting to code True Online learning</summary><p>
+2. Added performance metric to compare learning methods <br/>
+</p></details>
+<details><summary>18 Oct 2016: playing with jupyter notebooks </summary><p>
 1. [notebook](http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/mgbukov/dynamic_MC/jupyter/example.html)
 </p></details>
 &nbsp; &nbsp; 17 Oct 2016: Bug in the tiling resolved. Reproduced Barto's plots for Car mountain
