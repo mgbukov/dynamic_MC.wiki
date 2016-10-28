@@ -2,9 +2,9 @@
 
 &nbsp; &nbsp; 27 Oct 2016: corrected few bugs in ABQ
 
-&nbsp; &nbsp; 28 Oct 2016: added Q-U, Q-U-TO (all converge), and Q-WIS-GTD, ABQ (diverge)
+&nbsp; &nbsp; 26 Oct 2016: added Q-U, Q-U-TO (all converge), and Q-WIS-GTD, ABQ (diverge)
 
-&nbsp; &nbsp; 26 Oct 2016: added Q-TO (converges)
+&nbsp; &nbsp; 25 Oct 2016: added Q-TO (converges)
 
 <details><summary>21 Oct 2016: continued exploring Q learning with t-dep states</summary><p>
 1. Redefined physics params of car mountain problem. Optimal protocol for standard Q-learning contains 31 states. <br/>
