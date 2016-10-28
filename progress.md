@@ -1,4 +1,11 @@
 # Oct 2016
+
+&nbsp; &nbsp; 27 Oct 2016: corrected few bugs in ABQ
+
+&nbsp; &nbsp; 28 Oct 2016: added Q-U, Q-U-TO (all converge), and Q-WIS-GTD, ABQ (diverge)
+
+&nbsp; &nbsp; 26 Oct 2016: added Q-TO (converges)
+
 <details><summary>21 Oct 2016: continued exploring Q learning with t-dep states</summary><p>
 1. Redefined physics params of car mountain problem. Optimal protocol for standard Q-learning contains 31 states. <br/>
 2. Time-dep Q-learning converges at 40 steps for `eps=0`. 
@@ -17,6 +24,7 @@
 </p></details>
 
 &nbsp; &nbsp; 17 Oct 2016: Bug in the tiling resolved. Reproduced Sutton&Barto's plots for Car mountain
+
 <details><summary>16 Oct 2016: found bug with the features vector `Theta` </summary><p>
 1. `Theta` vector must contain all 2D elements of the tilings.
 </p></details>
