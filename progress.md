@@ -15,7 +15,7 @@
 1. Edited function RL_QL_time in func_approx.py. Works slowly, requires many episodes to converge. <br/>
 </p></details>
 
-<details><summary>19 Oct 2016: Performance metric, starting to code True Online learning</summary><p>
+<details><summary>19 Oct 2016: performance metric, starting to code True Online learning</summary><p>
 1. Added performance metric to compare learning methods <br/>
 </p></details>
 
@@ -23,7 +23,7 @@
 1. [notebook](http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/mgbukov/dynamic_MC/jupyter/example.html)
 </p></details>
 
-&nbsp; &nbsp; 17 Oct 2016: Bug in the tiling resolved. Reproduced Sutton&Barto's plots for Car mountain
+&nbsp; &nbsp; 17 Oct 2016: bug in the tiling resolved. Reproduced Sutton&Barto's plots for Car mountain
 
 <details><summary>16 Oct 2016: found bug with the features vector `Theta` </summary><p>
 1. `Theta` vector must contain all 2D elements of the tilings.
