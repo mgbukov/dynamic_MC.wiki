@@ -2,7 +2,7 @@
 
 &nbsp; &nbsp; 27 Oct 2016: corrected few bugs in ABQ (still diverges)
 
-&nbsp; &nbsp; 26 Oct 2016: added Q-U, Q-U-TO (all converge), and Q-WIS-GTD, ABQ (diverge)
+&nbsp; &nbsp; 26 Oct 2016: added Q-U, Q-U-TO (all converge), and Q-WIS-GTD, ABQ (both diverge)
 
 &nbsp; &nbsp; 25 Oct 2016: added Q-TO (converges)
 
