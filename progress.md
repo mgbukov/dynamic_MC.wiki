@@ -1,3 +1,6 @@
+# Nov 2016
+&nbsp; &nbsp; 2 Nov 2016: Simulated annealing using QuSpin is working, can now benchmarks R-learning !
+
 # Oct 2016
 
 &nbsp; &nbsp; 27 Oct 2016: corrected few bugs in ABQ (still diverges)
