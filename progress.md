@@ -1,8 +1,13 @@
-# Nov 2016
-
-<details><summary>13 Nov 2016: example: playing with jupyter notebooks </summary><p>
-1. [notebook](http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/mgbukov/dynamic_MC/jupyter/example.html)
+# Oct 2016
+<details><summary>17 Oct 2016: Bug in the tiling resolved. Reproduced Barto's plots for Car mountain </summary><p>
+1. 
 </p></details>
-
-&nbsp; &nbsp; 13 Nov 2016: Setting up project wiki
-
+<details><summary>16 Oct 2016: found bug with the features vector `Theta` </summary><p>
+1. `Theta` vector must contain all 2D elements of the tilings.
+</p></details>
+<details><summary>15 Oct 2016: started project</summary><p>
+1. Q-learning converges faster than SARSA;<br/>
+2. Q-learning with t-dep states learn but not efficiently;<br/>
+3. problem for SARSA, QL, QL_time to converge for `eps=0.1`;<br/>
+4. SARSA does not completely reproduce Fig from Sutton&Barto
+</p></details>
