@@ -1,5 +1,5 @@
 # Jan 2016
-<details><summary>2 Jan 2017: Running simulated annealing for obtaining bunch or comparisions</summary><p>
+<details><summary>2 Jan 2017: Running simulated annealing for obtaining bunch or comparisons</summary><p>
  - First running zero-temperature with various evolution times <br/>
  - Saving protocols and all internal info for later use (computing order parameters and different metrics, etc.) 
  - Quenching from T=0.04 with different number of quenches
