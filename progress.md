@@ -1,3 +1,7 @@
+# Dec 2016
+
+&nbsp; &nbsp; 15 Dec 2016: Simulated annealing set-up so it can be compared one to one with reinforcement learning.
+
 # Nov 2016
 &nbsp; &nbsp; 2 Nov 2016: Simulated annealing using QuSpin is working, can now benchmark RL!
 
