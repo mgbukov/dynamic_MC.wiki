@@ -1,8 +1,8 @@
-Marin:
+* Marin:
 1. Investigate convergence in the case of time-dependent states
 2. Understand importance sampling for tabular methods ? 
 3. Make jupyter notebook of results (template available) that contains plots, data used for the plot, py script for plot and py script to generate data. Use a fixed seed (reproducibility).
-Alex:
+* Alex:
 1. Implement a stochastic gradient descent option (annealing at zero temperature)
 2. Run codes for following specifications and compute the following quantities:
 - Do the F vs total time T curve
